@@ -33,7 +33,7 @@ OPENAI_API_KEY=your_api_key_here
 Optional:
 
 ```bash
-OPENAI_MODEL=gpt-4.1-mini
+OPENAI_MODEL=gpt-5.4-mini
 PORT=3001
 HOST=127.0.0.1
 CLIENT_ORIGIN=http://localhost:5173,http://127.0.0.1:5173
